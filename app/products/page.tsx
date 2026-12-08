@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowLeft, ArrowRight, Globe, Smartphone, Bell, Users, MapPin, DollarSign, Leaf, Car, Clock, Star } from "lucide-react";
+import { ArrowLeft, ArrowRight, BarChart3, Globe, Bell, Users, MapPin, Leaf, Clock, Star } from "lucide-react";
 
 export default function Products() {
   return (
@@ -44,8 +44,7 @@ export default function Products() {
               </div>
               
               <p className="text-xl text-gray-600 mb-6">
-                Never miss garbage pickup day again! Our intelligent reminder system helps you stay on top of 
-                waste management with smart notifications, community features, and eco-friendly tracking.
+                Never miss collection day again. Garbage Go gives you your exact pickup schedule and reminders for the City of London, Ontario and the Region of Waterloo.
               </p>
               
               <div className="space-y-4 mb-8">
@@ -60,16 +59,16 @@ export default function Products() {
                 <div className="flex items-start space-x-3">
                   <Users className="h-6 w-6 text-green-600 mt-1" />
                   <div>
-                    <h3 className="font-semibold text-gray-900">Community Features</h3>
-                    <p className="text-gray-600">Connect with neighbors and share pickup schedules and waste management tips</p>
+                    <h3 className="font-semibold text-gray-900">Exact schedule for your address</h3>
+                    <p className="text-gray-600">Pick your address from the City&apos;s records and see every upcoming collection, including holiday and yard waste weeks.</p>
                   </div>
                 </div>
                 
                 <div className="flex items-start space-x-3">
                   <Leaf className="h-6 w-6 text-green-600 mt-1" />
                   <div>
-                    <h3 className="font-semibold text-gray-900">Eco-Tracking</h3>
-                    <p className="text-gray-600">Monitor your environmental impact and get recycling tips</p>
+                    <h3 className="font-semibold text-gray-900">What goes where</h3>
+                    <p className="text-gray-600">Look up any item and get the right bin or drop-off, from City guidance (London).</p>
                   </div>
                 </div>
               </div>
@@ -90,22 +89,35 @@ export default function Products() {
                   <Globe className="h-16 w-16 text-green-600 mx-auto mb-4" />
                   <h3 className="text-xl font-bold text-gray-900 mb-2">Garbage Go</h3>
                   <p className="text-gray-600 mb-4">Your smart waste management companion</p>
-                  <div className="space-y-2 text-sm text-gray-500">
-                    <div className="flex justify-between">
-                      <span>Downloads</span>
-                      <span>10,000+</span>
-                    </div>
-                    <div className="flex justify-between">
-                      <span>Rating</span>
-                      <div className="flex items-center">
-                        <Star className="h-4 w-4 text-yellow-400 fill-current" />
-                        <span className="ml-1">4.8</span>
-                      </div>
-                    </div>
-                  </div>
+                  <p className="text-sm text-gray-500">Available on the App Store and Google Play</p>
                 </div>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ReveIQ Section */}
+      <section className="py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-3xl">
+            <div className="flex items-center mb-6">
+              <div className="bg-indigo-100 w-16 h-16 rounded-xl flex items-center justify-center mr-4">
+                <BarChart3 className="h-8 w-8 text-indigo-600" aria-hidden="true" />
+              </div>
+              <h2 className="text-4xl font-bold text-gray-900">ReveIQ</h2>
+            </div>
+            <p className="text-xl text-gray-600 mb-6">
+              App analytics for App Store and Google Play developers. ReveIQ brings installs, uninstalls,
+              retention, crashes and reviews from both stores into one place, with no SDK in your app,
+              so you can see why users leave. ReveIQ is made by Outofbox Inc.
+            </p>
+            <p className="text-gray-600 mb-8">
+              Free for one store; Pro adds both stores and full history. Details and current prices are on the ReveIQ website.
+            </p>
+            <a href="https://reveiq.com" className="bg-indigo-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-indigo-700 transition-colors inline-flex items-center">
+              Visit ReveIQ <ArrowRight className="ml-2 h-5 w-5" aria-hidden="true" />
+            </a>
           </div>
         </div>
       </section>
@@ -116,12 +128,12 @@ export default function Products() {
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Why Choose Our Solutions?</h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Both applications are built with user experience in mind, offering reliable, 
+              Our products are built with user experience in mind, offering reliable, 
               efficient solutions to everyday challenges.
             </p>
           </div>
           
-          <div className="grid md:grid-cols-2 gap-8">
+          <div className="max-w-2xl mx-auto">
             {/* Garbage Go Benefits */}
             <div className="bg-white rounded-xl shadow-lg p-8">
               <div className="flex items-center mb-6">
@@ -136,42 +148,15 @@ export default function Products() {
                 </li>
                 <li className="flex items-start space-x-3">
                   <Leaf className="h-5 w-5 text-green-600 mt-1" />
-                  <span className="text-gray-700">Improve recycling habits</span>
+                  <span className="text-gray-700">Know which bin each item goes in</span>
                 </li>
                 <li className="flex items-start space-x-3">
                   <Users className="h-5 w-5 text-green-600 mt-1" />
-                  <span className="text-gray-700">Build community connections</span>
+                  <span className="text-gray-700">Save several addresses and switch between them</span>
                 </li>
                 <li className="flex items-start space-x-3">
                   <Bell className="h-5 w-5 text-green-600 mt-1" />
                   <span className="text-gray-700">Customizable reminder system</span>
-                </li>
-              </ul>
-            </div>
-
-            {/* Ride Buddy Benefits */}
-            <div className="bg-white rounded-xl shadow-lg p-8">
-              <div className="flex items-center mb-6">
-                <Smartphone className="h-8 w-8 text-blue-600 mr-3" />
-                <h3 className="text-2xl font-bold text-gray-900">Ride Buddy Benefits</h3>
-              </div>
-              
-              <ul className="space-y-4">
-                <li className="flex items-start space-x-3">
-                  <DollarSign className="h-5 w-5 text-blue-600 mt-1" />
-                  <span className="text-gray-700">Reduce commuting costs by up to 50%</span>
-                </li>
-                <li className="flex items-start space-x-3">
-                  <Car className="h-5 w-5 text-blue-600 mt-1" />
-                  <span className="text-gray-700">Decrease traffic congestion</span>
-                </li>
-                <li className="flex items-start space-x-3">
-                  <Users className="h-5 w-5 text-blue-600 mt-1" />
-                  <span className="text-gray-700">Meet like-minded commuters</span>
-                </li>
-                <li className="flex items-start space-x-3">
-                  <Leaf className="h-5 w-5 text-blue-600 mt-1" />
-                  <span className="text-gray-700">Reduce carbon footprint</span>
                 </li>
               </ul>
             </div>
@@ -184,7 +169,7 @@ export default function Products() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Ready to Get Started?</h2>
           <p className="text-xl text-indigo-200 mb-8 max-w-3xl mx-auto">
-            Join thousands of users who are already making their lives easier with our innovative solutions.
+            Questions about our apps, or an idea you want built? Get in touch.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/contact" className="bg-white text-indigo-600 px-8 py-3 rounded-lg text-lg font-semibold hover:bg-gray-100 transition-colors">
@@ -207,7 +192,7 @@ export default function Products() {
                 Creating innovative digital solutions that make everyday life easier and more efficient.
               </p>
               <p className="text-gray-400">
-                © 2025 OutOfBox.Solutions. All rights reserved.
+                © 2026 Outofbox Inc. All rights reserved.
               </p>
             </div>
             
@@ -215,6 +200,7 @@ export default function Products() {
               <h4 className="text-lg font-semibold mb-4">Products</h4>
               <ul className="space-y-2 text-gray-400">
                 <li><a href="https://garbagego.ca" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">Garbage Go</a></li>
+                <li><a href="https://reveiq.com" className="hover:text-white transition-colors">ReveIQ</a></li>
                 <li><Link href="/contact" className="hover:text-white transition-colors">Custom Solutions</Link></li>
               </ul>
             </div>
@@ -222,7 +208,7 @@ export default function Products() {
             <div>
               <h4 className="text-lg font-semibold mb-4">Contact</h4>
               <ul className="space-y-2 text-gray-400">
-                <li><a href="mailto:harin.shah@outofboxsolutions" className="hover:text-white transition-colors">harin.shah@outofboxsolutions</a></li>
+                <li><a href="mailto:harin.shah@outofbox.solutions" className="hover:text-white transition-colors">harin.shah@outofbox.solutions</a></li>
                 <li><Link href="/contact" className="hover:text-white transition-colors">Support</Link></li>
               </ul>
             </div>

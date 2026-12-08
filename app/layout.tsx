@@ -19,7 +19,7 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   title: "OutOfBox.Solutions - Making Life Easier One App at a Time",
-  description: "We create innovative apps and web applications that simplify your daily tasks. From garbage pickup reminders to ride-sharing solutions, we're here to solve real-world problems.",
+  description: "We create innovative apps and web applications that simplify your daily tasks. From garbage-day reminders to app analytics for developers, we build software that solves real problems.",
   keywords: "apps, web development, software solutions, garbage go, mobile apps",
   authors: [{ name: "OutOfBox.Solutions" }],
   icons: {
