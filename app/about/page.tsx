@@ -193,6 +193,7 @@ export default function About() {
               <h4 className="text-lg font-semibold mb-4">Products</h4>
               <ul className="space-y-2 text-gray-400">
                 <li><a href="https://garbagego.ca" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">Garbage Go</a></li>
+                <li><a href="https://reveiq.com" className="hover:text-white transition-colors">ReveIQ</a></li>
                 <li><Link href="/#contact" className="hover:text-white transition-colors">Custom Solutions</Link></li>
               </ul>
             </div>
@@ -200,7 +201,7 @@ export default function About() {
             <div>
               <h4 className="text-lg font-semibold mb-4">Contact</h4>
               <ul className="space-y-2 text-gray-400">
-                <li><a href="mailto:harin.shah@outofboxsolutions" className="hover:text-white transition-colors">harin.shah@outofboxsolutions</a></li>
+                <li><a href="mailto:harin.shah@outofbox.solutions" className="hover:text-white transition-colors">harin.shah@outofbox.solutions</a></li>
                 <li><Link href="/#contact" className="hover:text-white transition-colors">Support</Link></li>
               </ul>
             </div>

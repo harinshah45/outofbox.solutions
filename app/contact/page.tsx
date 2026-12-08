@@ -138,8 +138,8 @@ export default function Contact() {
                   <div>
                     <h3 className="text-lg font-semibold text-gray-900 mb-1">Email Us</h3>
                     <p className="text-gray-600 mb-2">Send us an email anytime!</p>
-                    <a href="mailto:harin.shah@outofboxsolutions" className="text-indigo-600 hover:text-indigo-700 font-medium">
-                      harin.shah@outofboxsolutions
+                    <a href="mailto:harin.shah@outofbox.solutions" className="text-indigo-600 hover:text-indigo-700 font-medium">
+                      harin.shah@outofbox.solutions
                     </a>
                   </div>
                 </div>
@@ -261,6 +261,7 @@ export default function Contact() {
               <h4 className="text-lg font-semibold mb-4">Products</h4>
               <ul className="space-y-2 text-gray-400">
                 <li><a href="https://garbagego.ca" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">Garbage Go</a></li>
+                <li><a href="https://reveiq.com" className="hover:text-white transition-colors">ReveIQ</a></li>
                 <li><Link href="/contact" className="hover:text-white transition-colors">Custom Solutions</Link></li>
               </ul>
             </div>
@@ -268,7 +269,7 @@ export default function Contact() {
             <div>
               <h4 className="text-lg font-semibold mb-4">Contact</h4>
               <ul className="space-y-2 text-gray-400">
-                <li><a href="mailto:harin.shah@outofboxsolutions" className="hover:text-white transition-colors">harin.shah@outofboxsolutions</a></li>
+                <li><a href="mailto:harin.shah@outofbox.solutions" className="hover:text-white transition-colors">harin.shah@outofbox.solutions</a></li>
                 <li><Link href="/contact" className="hover:text-white transition-colors">Support</Link></li>
               </ul>
             </div>

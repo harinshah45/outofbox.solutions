@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowLeft, ArrowRight, Globe, Smartphone, Bell, Users, MapPin, DollarSign, Leaf, Car, Clock, Star } from "lucide-react";
+import { ArrowLeft, ArrowRight, BarChart3, Globe, Smartphone, Bell, Users, MapPin, DollarSign, Leaf, Car, Clock, Star } from "lucide-react";
 
 export default function Products() {
   return (
@@ -110,6 +110,31 @@ export default function Products() {
         </div>
       </section>
 
+      {/* ReveIQ Section */}
+      <section className="py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-3xl">
+            <div className="flex items-center mb-6">
+              <div className="bg-indigo-100 w-16 h-16 rounded-xl flex items-center justify-center mr-4">
+                <BarChart3 className="h-8 w-8 text-indigo-600" aria-hidden="true" />
+              </div>
+              <h2 className="text-4xl font-bold text-gray-900">ReveIQ</h2>
+            </div>
+            <p className="text-xl text-gray-600 mb-6">
+              App analytics for App Store and Google Play developers. ReveIQ brings installs, uninstalls,
+              retention, crashes and reviews from both stores into one place, with no SDK in your app,
+              so you can see why users leave.
+            </p>
+            <p className="text-gray-600 mb-8">
+              Free for one store; Pro adds both stores and full history. Details and current prices are on the ReveIQ website.
+            </p>
+            <a href="https://reveiq.com" className="bg-indigo-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-indigo-700 transition-colors inline-flex items-center">
+              Visit ReveIQ <ArrowRight className="ml-2 h-5 w-5" aria-hidden="true" />
+            </a>
+          </div>
+        </div>
+      </section>
+
       {/* Features Comparison */}
       <section className="py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -215,6 +240,7 @@ export default function Products() {
               <h4 className="text-lg font-semibold mb-4">Products</h4>
               <ul className="space-y-2 text-gray-400">
                 <li><a href="https://garbagego.ca" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">Garbage Go</a></li>
+                <li><a href="https://reveiq.com" className="hover:text-white transition-colors">ReveIQ</a></li>
                 <li><Link href="/contact" className="hover:text-white transition-colors">Custom Solutions</Link></li>
               </ul>
             </div>
@@ -222,7 +248,7 @@ export default function Products() {
             <div>
               <h4 className="text-lg font-semibold mb-4">Contact</h4>
               <ul className="space-y-2 text-gray-400">
-                <li><a href="mailto:harin.shah@outofboxsolutions" className="hover:text-white transition-colors">harin.shah@outofboxsolutions</a></li>
+                <li><a href="mailto:harin.shah@outofbox.solutions" className="hover:text-white transition-colors">harin.shah@outofbox.solutions</a></li>
                 <li><Link href="/contact" className="hover:text-white transition-colors">Support</Link></li>
               </ul>
             </div>

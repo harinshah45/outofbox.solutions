@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, CheckCircle, Code, Smartphone, Globe, Users } from "lucide-react";
+import { ArrowRight, BarChart3, CheckCircle, Code, Smartphone, Globe, Users } from "lucide-react";
 
 export default function Home() {
   return (
@@ -122,8 +122,29 @@ export default function Home() {
               </div>
             </div>
 
-            {/* Ride Buddy */}
-            {/* Removed Ride Buddy section */}
+            {/* ReveIQ */}
+            <div className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
+              <div className="p-8">
+                <div className="flex items-center mb-4">
+                  <div className="bg-indigo-100 w-12 h-12 rounded-lg flex items-center justify-center mr-4">
+                    <BarChart3 className="h-6 w-6 text-indigo-600" aria-hidden="true" />
+                  </div>
+                  <h3 className="text-2xl font-bold text-gray-900">ReveIQ</h3>
+                </div>
+                <p className="text-gray-600 mb-6">
+                  App analytics for App Store and Google Play developers: installs, uninstalls, retention,
+                  crashes and reviews from both stores in one place, with no SDK in your app.
+                </p>
+                <div className="flex flex-wrap gap-2 mb-6">
+                  <span className="bg-indigo-100 text-indigo-800 px-3 py-1 rounded-full text-sm">App Store</span>
+                  <span className="bg-indigo-100 text-indigo-800 px-3 py-1 rounded-full text-sm">Google Play</span>
+                  <span className="bg-indigo-100 text-indigo-800 px-3 py-1 rounded-full text-sm">No SDK</span>
+                </div>
+                <a href="https://reveiq.com" className="inline-flex items-center text-indigo-600 hover:text-indigo-700 font-semibold">
+                  ReveIQ app analytics <ArrowRight className="ml-2 h-4 w-4" aria-hidden="true" />
+                </a>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -136,7 +157,7 @@ export default function Home() {
             Have an idea for an app or need a custom solution? Let&apos;s discuss how we can help bring your vision to life.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="mailto:harin.shah@outofboxsolutions" className="bg-white text-indigo-600 px-8 py-3 rounded-lg text-lg font-semibold hover:bg-gray-100 transition-colors">
+            <a href="mailto:harin.shah@outofbox.solutions" className="bg-white text-indigo-600 px-8 py-3 rounded-lg text-lg font-semibold hover:bg-gray-100 transition-colors">
               Email Us
             </a>
             <Link href="/contact" className="border-2 border-white text-white px-8 py-3 rounded-lg text-lg font-semibold hover:bg-white hover:text-indigo-600 transition-colors">
@@ -164,6 +185,7 @@ export default function Home() {
               <h4 className="text-lg font-semibold mb-4">Products</h4>
               <ul className="space-y-2 text-gray-400">
                 <li><a href="https://garbagego.ca" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">Garbage Go</a></li>
+                <li><a href="https://reveiq.com" className="hover:text-white transition-colors">ReveIQ</a></li>
                 <li><Link href="/contact" className="hover:text-white transition-colors">Custom Solutions</Link></li>
               </ul>
             </div>
@@ -171,7 +193,7 @@ export default function Home() {
             <div>
               <h4 className="text-lg font-semibold mb-4">Contact</h4>
               <ul className="space-y-2 text-gray-400">
-                <li><a href="mailto:harin.shah@outofboxsolutions" className="hover:text-white transition-colors">harin.shah@outofboxsolutions</a></li>
+                <li><a href="mailto:harin.shah@outofbox.solutions" className="hover:text-white transition-colors">harin.shah@outofbox.solutions</a></li>
                 <li><Link href="/contact" className="hover:text-white transition-colors">Support</Link></li>
               </ul>
             </div>
