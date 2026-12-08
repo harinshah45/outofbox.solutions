@@ -44,8 +44,7 @@ export default function Products() {
               </div>
               
               <p className="text-xl text-gray-600 mb-6">
-                Never miss garbage pickup day again! Our intelligent reminder system helps you stay on top of 
-                waste management with smart notifications, community features, and eco-friendly tracking.
+                Never miss collection day again. Garbage Go gives you your exact pickup schedule and reminders for the City of London, Ontario and the Region of Waterloo.
               </p>
               
               <div className="space-y-4 mb-8">
@@ -60,16 +59,16 @@ export default function Products() {
                 <div className="flex items-start space-x-3">
                   <Users className="h-6 w-6 text-green-600 mt-1" />
                   <div>
-                    <h3 className="font-semibold text-gray-900">Community Features</h3>
-                    <p className="text-gray-600">Connect with neighbors and share pickup schedules and waste management tips</p>
+                    <h3 className="font-semibold text-gray-900">Exact schedule for your address</h3>
+                    <p className="text-gray-600">Pick your address from the City&apos;s records and see every upcoming collection, including holiday and yard waste weeks.</p>
                   </div>
                 </div>
                 
                 <div className="flex items-start space-x-3">
                   <Leaf className="h-6 w-6 text-green-600 mt-1" />
                   <div>
-                    <h3 className="font-semibold text-gray-900">Eco-Tracking</h3>
-                    <p className="text-gray-600">Monitor your environmental impact and get recycling tips</p>
+                    <h3 className="font-semibold text-gray-900">What goes where</h3>
+                    <p className="text-gray-600">Look up any item and get the right bin or drop-off, from City guidance (London).</p>
                   </div>
                 </div>
               </div>
@@ -149,11 +148,11 @@ export default function Products() {
                 </li>
                 <li className="flex items-start space-x-3">
                   <Leaf className="h-5 w-5 text-green-600 mt-1" />
-                  <span className="text-gray-700">Improve recycling habits</span>
+                  <span className="text-gray-700">Know which bin each item goes in</span>
                 </li>
                 <li className="flex items-start space-x-3">
                   <Users className="h-5 w-5 text-green-600 mt-1" />
-                  <span className="text-gray-700">Build community connections</span>
+                  <span className="text-gray-700">Save several addresses and switch between them</span>
                 </li>
                 <li className="flex items-start space-x-3">
                   <Bell className="h-5 w-5 text-green-600 mt-1" />

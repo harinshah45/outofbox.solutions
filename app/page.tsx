@@ -108,13 +108,12 @@ export default function Home() {
                   <h3 className="text-2xl font-bold text-gray-900">Garbage Go</h3>
                 </div>
                 <p className="text-gray-600 mb-6">
-                  Never miss garbage pickup day again! Our smart reminder system helps you stay on top of 
-                  waste management with customizable notifications and neighborhood coordination features.
+                  Never miss collection day again. Garbage Go gives you your exact pickup schedule and reminders for the City of London, Ontario and the Region of Waterloo.
                 </p>
                 <div className="flex flex-wrap gap-2 mb-6">
                   <span className="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm">Reminders</span>
-                  <span className="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm">Community</span>
-                  <span className="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm">Eco-Friendly</span>
+                  <span className="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm">Schedule</span>
+                  <span className="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm">What Goes Where</span>
                 </div>
                 <Link href="https://garbagego.ca" target="_blank" rel="noopener noreferrer" className="inline-flex items-center text-green-600 hover:text-green-700 font-semibold">
                   Learn More <ArrowRight className="ml-2 h-4 w-4" />
