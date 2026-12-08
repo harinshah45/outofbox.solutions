@@ -185,7 +185,7 @@ export default function About() {
                 Creating innovative digital solutions that make everyday life easier and more efficient.
               </p>
               <p className="text-gray-400">
-                © 2025 OutOfBox.Solutions. All rights reserved.
+                © 2026 Outofbox Inc. All rights reserved.
               </p>
             </div>
             

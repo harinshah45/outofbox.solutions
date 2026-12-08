@@ -35,7 +35,7 @@ export default function Home() {
           </h1>
           <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
             We create innovative apps and web applications that simplify your daily tasks. 
-            From garbage pickup reminders to ride-sharing solutions, we&apos;re here to solve real-world problems.
+            From garbage-day reminders to app analytics for developers, we build software that solves real problems.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/products" className="bg-indigo-600 text-white px-8 py-3 rounded-lg text-lg font-semibold hover:bg-indigo-700 transition-colors flex items-center justify-center">
@@ -177,7 +177,7 @@ export default function Home() {
                 Creating innovative digital solutions that make everyday life easier and more efficient.
               </p>
               <p className="text-gray-400">
-                © 2025 OutOfBox.Solutions. All rights reserved.
+                © 2026 Outofbox Inc. All rights reserved.
               </p>
             </div>
             
